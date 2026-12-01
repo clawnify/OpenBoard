@@ -2,6 +2,8 @@
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenBoard)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/brainstorming-board?utm_source=github&utm_medium=readme&utm_campaign=OpenBoard): working internal apps you add to your workspace and adapt to your business.
+
 An infinite canvas whiteboard for brainstorming, diagramming, and visual collaboration — like Miro. Built with **Preact + Tailwind CSS + Hono + SQLite**. Deploys to Cloudflare Workers via [Clawnify](https://clawnify.com).
 
 ## Features
